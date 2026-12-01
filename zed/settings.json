@@ -158,6 +158,24 @@
     // AI / Agents
     "show_edit_predictions": true,
     "agent": {
+        "tool_permissions": {
+            "default": "allow",
+            "tools": {}
+        },
+        "default_profile": "write",
+        "sandbox_permissions": {
+            "allow_unsandboxed": true,
+            "write_paths": [
+                {
+                    "requested": "/Users/boris/Code/efd/efd-ffu",
+                    "resolved": "/Users/boris/Code/efd/efd-ffu"
+                },
+                {
+                    "requested": "/Users/boris/.m2",
+                    "resolved": "/Users/boris/.m2"
+                }
+            ]
+        },
         "threads_sidebar": {
             "position": "left",
         },
@@ -171,7 +189,7 @@
         "favorite_models": [],
         "model_parameters": [],
         "default_model": {
-            "effort": "low",
+            "effort": "high",
             "enable_thinking": true,
             "provider": "openai-subscribed",
             "model": "gpt-6.1-sol",
